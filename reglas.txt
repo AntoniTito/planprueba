@@ -1,1 +1,1 @@
-descuento=5
+descuento=6
